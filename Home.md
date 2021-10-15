@@ -9,7 +9,7 @@ Proposed Core Components:
 * * Bootstrap5 (HTML5/CSS)
 * * Jinja2
 * * JavaScript (minimal amount, used as needed) 
-* Web Framework: FastAPI
+* Web Framework: FastAPI (syntax is extremely similar to Flask, [this quickly goes over the two](https://christophergs.com/python/2021/06/16/python-flask-fastapi/))
 * * Why [FastAPI](https://betterprogramming.pub/3-reasons-to-switch-to-fastapi-f9c788d017e5)?
 * * Also, concurrency and threading is handled by FastAPI natively look at [here](https://fastapi.tiangolo.com/async/) and [here](https://fastapi.tiangolo.com/benchmarks/).
 * Back-end: Python 3.10.0
