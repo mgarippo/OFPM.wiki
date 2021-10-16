@@ -32,3 +32,5 @@ User Story:
 
 System Story:
 > System takes request from user. System looks up IP addresses in database of IPs (configured by admin). System finds IP in database and notes the risk level assigned to it. System take request and send it to the approval for that specific risk level. System waits for approval/denial. Once approved System will make API call to firewall and return success/failure of api call (with error details if provided). System closes request and notifies user.
+
+Licensing: TBD (most likely GPLv3)
