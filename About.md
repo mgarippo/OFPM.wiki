@@ -13,6 +13,7 @@ Proposed Core Components:
 * * Why [FastAPI](https://betterprogramming.pub/3-reasons-to-switch-to-fastapi-f9c788d017e5)?
 * * Also, concurrency and threading is handled by FastAPI natively look at [here](https://fastapi.tiangolo.com/async/) and [here](https://fastapi.tiangolo.com/benchmarks/).
 * Back-end: Python 3.10.0
+* Database Toolkit: SQLAlchemy (vanilla plain ole SQLAlchemy)
 * Database: SQLite (for now until a more production ready database with threading and speed is researched)
 
 Goals:
